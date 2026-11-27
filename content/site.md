@@ -1,9 +1,9 @@
 ---
-brand_name: Shermanator
+brand_name: Mary Sherman Consulting
 brand_suffix: LLC
 person_name: Mary Sherman
-page_title: Shermanator LLC | Mary Sherman
-description: Mary Sherman brings over eight years of experience in program management, compliance, and child protection. Explore people-first consulting with Shermanator LLC.
+page_title: Mary Sherman Consulting LLC | Mary Sherman
+description: Mary Sherman brings over eight years of experience in program management, compliance, and child protection. Explore people-first consulting with Mary Sherman Consulting LLC.
 social_description: Thoughtful programs. Meaningful change. Program development, compliance, and team support with Mary Sherman.
 linkedin_url: https://www.linkedin.com/in/shermanmary/
 linkedin_label: Mary Sherman on LinkedIn

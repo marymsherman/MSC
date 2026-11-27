@@ -1,6 +1,6 @@
 # Project Instructions
 
-- [x] Requirements clarified: a bright sage-green business website for Mary Sherman, using Shermanator LLC as a working name.
+- [x] Requirements clarified: a bright sage-green business website for Mary Sherman, using Mary Sherman Consulting LLC as a working name.
 - [x] Project scaffolded in the existing workspace with Vite, vanilla JavaScript, and Cloudflare Workers static assets.
 - [x] Responsive website customized using the user-provided professional summary.
 - [x] No editor extensions required.

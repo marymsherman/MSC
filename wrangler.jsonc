@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "shermanator-website",
+  "name": "Mary-Sherman-Consulting-website",
   "main": "worker/index.js",
   "compatibility_date": "2026-10-12",
   "workers_dev": true,

@@ -1,4 +1,4 @@
-# Shermanator LLC
+# Mary Sherman Consulting LLC
 
 A bright, sage-green consulting website for Mary Sherman. Built with vanilla
 JavaScript, Vite, and lucide icons, and configured for Cloudflare Workers static
@@ -12,7 +12,7 @@ of experience, technical support for four long-term foster-care programs at
 Global Refuge, two program launches, and expertise in program development,
 compliance, grants, and stakeholder engagement.
 
-Shermanator LLC is a working business name, not a claim of registered LLC status.
+Mary Sherman Consulting LLC is a working business name, not a claim of registered LLC status.
 The services and first-person copy are proposed positioning for Mary's review.
 No testimonials, qualifications, employment dates, or contact details have been
 invented. The LinkedIn link points to https://www.linkedin.com/in/shermanmary/.
@@ -72,7 +72,7 @@ is installed on PATH. On this machine, the build can also be run in PowerShell:
    `/api/config` Worker endpoint deploy together. No Cloudflare Pages project is
    required.
 
-4. To add a domain, open **Workers & Pages > shermanator-website > Settings >
+4. To add a domain, open **Workers & Pages > Mary Sherman Consulting-website > Settings >
    Domains & Routes > Add > Custom Domain** in Cloudflare. Use a domain in a
    Cloudflare-managed zone. Cloudflare manages DNS and HTTPS for that route.
 

@@ -11,7 +11,7 @@ ready_status: Your draft is ready. No message has been sent.
 copied_status: Inquiry copied. Your message has not been sent.
 clipboard_unavailable: Clipboard access is unavailable. Your draft is selected for copying.
 whitespace_error: Please enter a value, not only spaces.
-subject_prefix: Shermanator inquiry
+subject_prefix: Mary Sherman Consulting inquiry
 greeting: Hello Mary,
 interest_label: Interested in
 organization_label: Organization

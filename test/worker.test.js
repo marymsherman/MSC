@@ -41,8 +41,8 @@ test('non-API routes delegate to Cloudflare static assets', async () => {
   const response = await worker.fetch(request, {
     ASSETS: { fetch: async (assetRequest) => {
       assert.equal(assetRequest, request);
-      return new Response('Shermanator LLC');
+      return new Response('Mary Sherman Consulting LLC');
     } },
   });
-  assert.equal(await response.text(), 'Shermanator LLC');
+  assert.equal(await response.text(), 'Mary Sherman Consulting LLC');
 });
