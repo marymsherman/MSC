@@ -7,8 +7,6 @@ lead: |
 image: /images/sherwoman.jpg
 image_alt: MS
 caption: |
-  Me^^ Gettin shit dooooone.
-  I should probably have a better picture here though
 detail: Working across federal, state, and private stakeholders to align grants, hiring, and contracts with agency standards.
 link_label: Connect with me on LinkedIn
 ---
