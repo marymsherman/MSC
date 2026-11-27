@@ -4,7 +4,7 @@ heading: |
   Let's make
   *meaningful progress.*
 email: ""
-email_placeholder: marypoopoo@poopoo.com
+email_placeholder: Please Contact through LinkedIn
 linkedin_label: Mary Sherman on LinkedIn
 form:
   name_label: Your name
